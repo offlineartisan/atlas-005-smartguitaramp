@@ -1,10 +1,16 @@
 # atlas-005-smartguitaramp
 
-Neural-network tube guitar amplifier emulator
+**Heated glass** · Drive a tube-style amp or load a GuitarML model.
+
+![Atlas 005 Heated glass CLAP editor with Heat, Cathode, Air and Output controls](docs/screenshot.png)
+
+[More in Amps and pedals](https://github.com/offlineartisan/gedk-atlas#amps-and-pedals) · [Browse all 150 plugins](https://github.com/offlineartisan/gedk-atlas)
 
 ## Background
 
 Built from [GuitarML/SmartGuitarAmp](https://github.com/GuitarML/SmartGuitarAmp) (Apache-2.0) as a real-time stereo CLAP plugin (Audio Effect) with an embedded software-rendered Arcade Phosphor UI, ported to pure Rust DSP using [GEDK](https://github.com/offlineartisan/gedk).
+
+Upstream project description — Neural-network tube guitar amplifier emulator
 
 ## Download (Linux & macOS CLAP)
 
