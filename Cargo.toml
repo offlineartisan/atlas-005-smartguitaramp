@@ -1,6 +1,6 @@
 [package]
 name = "atlas-005-smartguitaramp"
-version = "0.5.0"
+version = "0.5.1"
 edition = "2024"
 license = "MIT"
 description = "Neural-network tube guitar amplifier emulator"
